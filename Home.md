@@ -178,7 +178,7 @@ At last, we will take out all the elements from each bucket. Therefore, we get a
 
 ![image](https://user-images.githubusercontent.com/116454472/206922576-85db3baa-996b-4ef8-adf0-780c855ccfd2.png)
 
-We have understood the logic of the bucket sort. Let's implement the logic in a [Java](https://www.javatpoint.com/java-tutorial)
+We have understood the logic of the bucket sort. Let's implement the logic in a Java
 program and perform bucket sorting over an array.
 
 # Bucket Sort Java Program
