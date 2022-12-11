@@ -296,6 +296,7 @@ Sorted array after performing bucket sort:
 
 Un-sorted Array: 
 16, 1, 0, 6, 14, 4, 22, 19, 37, 34, 17, 39
+
 Sorted Array: 
 0, 1, 4, 6, 14, 16, 17, 19, 22, 34, 37, 39
 
