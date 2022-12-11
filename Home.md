@@ -184,9 +184,9 @@ program and perform bucket sorting over an array.
 # Bucket Sort Java Program
 
 **BucketSortExample1.java**
-
-import java.util.*;
 ```java
+import java.util.*;
+
 public class BucketSortExample1 {
     //user-defined method to sort array  
     private static void binSort(int[] array, int bucketSize) {
