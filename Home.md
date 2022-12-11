@@ -231,6 +231,7 @@ public class BucketSortExample1 {
 **Output:**
 
 Unsorted Array: [22, 45, 12, 8, 10, 6, 72, 81, 33, 18, 50, 14, 55, 0, 12, 55]
+
 Sorted Array: [0, 6, 8, 10, 12, 12, 14, 18, 22, 33, 45, 50, 55, 55, 72, 81]
 
 Let's create another Java program that generates array elements randomly and sorts them by using bucket sort.
